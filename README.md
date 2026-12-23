@@ -46,9 +46,12 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1043" height="441" alt="Screenshot 2026-12-23 130110" src="https://github.com/user-attachments/assets/01778e2e-f3dc-4756-8c5c-6a144b77db9d" />
+<img width="1041" height="437" alt="Screenshot 2026-12-23 130118" src="https://github.com/user-attachments/assets/c5bafa00-ed06-4b95-9694-02ba0425b57b" />
+<img width="1042" height="438" alt="Screenshot 2026-12-23 130126" src="https://github.com/user-attachments/assets/f3a46921-0eb2-44bd-87f7-618a3aa14917" />
 
-### Name:
-### Register Number:
+### Name:R.keerthika
+### Register Number:26011835
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
